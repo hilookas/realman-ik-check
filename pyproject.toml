@@ -7,7 +7,11 @@ authors = [
     { name = "lookas", email = "i@18kas.com" }
 ]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "modern-robotics>=1.1.1",
+    "mr-urdf-loader",
+    "urchin>=0.0.30",
+]
 
 [project.scripts]
 realman-ik-check = "realman_ik_check:main"
@@ -15,3 +19,11 @@ realman-ik-check = "realman_ik_check:main"
 [build-system]
 requires = ["uv_build>=0.9.18,<0.10.0"]
 build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "lib/mr_urdf_loader",
+]
+
+[tool.uv.sources]
+mr-urdf-loader = { workspace = true }

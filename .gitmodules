@@ -1,0 +1,6 @@
+[submodule "lib/rllab_urdfs"]
+	path = lib/rllab_urdfs
+	url = https://github.com/ly-xxx/rllab_urdfs
+[submodule "lib/mr_urdf_loader"]
+	path = lib/mr_urdf_loader
+	url = https://github.com/hilookas/mr_urdf_loader
